@@ -1,0 +1,17 @@
+/* Custom tambahan untuk animasi */
+html {
+  scroll-behavior: smooth;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Animasi menu responsif */
+#navLinks {
+  transition: all 0.3s ease-in-out;
+}
